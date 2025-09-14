@@ -4,7 +4,7 @@ status: backlog
 created: 2025-09-14T07:47:18Z
 progress: 0%
 prd: .claude/prds/task-creation-api.md
-github: [Will be updated when synced to GitHub]
+github: https://github.com/yaochangyu/event-bus/issues/1
 ---
 
 # Epic: Task Creation API
@@ -258,15 +258,15 @@ public class TaskDbContext : DbContext
 - **緩解策略**: 採用 TDD 方法，逐步實作與驗證
 
 ## Tasks Created
-- [ ] 001.md - BDD 測試情境建立 (parallel: true)
-- [ ] 002.md - Clean Architecture 介面定義 (parallel: true)
-- [ ] 003.md - 領域模型與合約建立 (parallel: true)
-- [ ] 004.md - API Controller 實作 (parallel: false, depends_on: [002, 003])
-- [ ] 005.md - TaskHandler 業務邏輯實作 (parallel: false, depends_on: [002, 003])
-- [ ] 006.md - TaskRepository 資料存取實作 (parallel: false, depends_on: [002, 003])
-- [ ] 007.md - InMemoryTaskQueue 實作 (parallel: true, depends_on: [002])
-- [ ] 008.md - 依賴注入和啟動設定 (parallel: false, depends_on: [004, 005, 006, 007])
-- [ ] 009.md - 整合測試執行與驗證 (parallel: false, depends_on: [001, 008])
+- [ ] #2 - BDD 測試情境建立 (parallel: true)
+- [ ] #3 - Clean Architecture 介面定義 (parallel: true)
+- [ ] #4 - 領域模型與合約建立 (parallel: true)
+- [ ] #5 - API Controller 實作 (parallel: false, depends_on: [3, 4])
+- [ ] #6 - TaskHandler 業務邏輯實作 (parallel: false, depends_on: [3, 4])
+- [ ] #7 - TaskRepository 資料存取實作 (parallel: false, depends_on: [3, 4])
+- [ ] #8 - InMemoryTaskQueue 實作 (parallel: true, depends_on: [3])
+- [ ] #9 - 依賴注入和啟動設定 (parallel: false, depends_on: [5, 6, 7, 8])
+- [ ] #10 - 整合測試執行與驗證 (parallel: false, depends_on: [2, 9])
 
 Total tasks: 9
 Parallel tasks: 4
